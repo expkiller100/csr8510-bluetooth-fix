@@ -6,6 +6,8 @@ A Bash utility for Arch Linux designed to help fix Bluetooth connectivity issues
 
 ### ⚠️ Important Notice
 
+⚠️ THIS SCRIPT RUNS COMMANDS WITH SUDO PRIVILEGES! USE AT YOUR OWN RISK!
+
 This project is still a work in progress and has not been tested on every system or hardware configuration. **I cannot guarantee that it will work on every PC, Bluetooth adapter, kernel version, or Linux installation.**
 
 Some features may not work as expected, and the automatic driver installation may fail on unsupported or untested kernel versions. Use this script at your own risk, review the code before running it with `sudo`, and make sure you understand the changes it may make to your system.
